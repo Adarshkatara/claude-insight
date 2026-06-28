@@ -9,9 +9,12 @@
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
+    "@types/chrome": "^0.2.0",
     "prettier": "^3.7.4",
     "turbo": "^2.10.0",
-    "typescript": "5.9.2"
+    "typescript": "5.9.2",
+    "vite": "^8.1.0",
+    "vite-plugin-static-copy": "^4.1.1"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {

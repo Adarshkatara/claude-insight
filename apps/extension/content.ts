@@ -1,0 +1,1 @@
+console.log("Claude Insight content script loaded");

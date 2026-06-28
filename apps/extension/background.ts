@@ -1,0 +1,1 @@
+console.log("Claude Insight background loaded");
